@@ -5,7 +5,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
-from test_arch_linux import function,bash
+from cove_shell import function, bash
 
 class LoopbackListeners(unittest.TestCase):
     def emit(self,enabled,port):
